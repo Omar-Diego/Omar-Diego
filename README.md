@@ -33,7 +33,7 @@ Software Development Engineering student at **Universidad Tecmilenio** (Chair of
 
 - **Web:** TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, CSS
 - **Mobile:** Kotlin, Jetpack Compose, Material 3, Room, React Native, Expo
-- **Backend & Data:** Node.js, Express, PostgreSQL, MySQL, Supabase, Python, Java
+- **Backend & Data:** Node.js, Express, PHP, Laravel, PostgreSQL, MySQL, Supabase, Python, Java
 - **Cloud & Ops:** AWS (EC2, S3, IAM), Linux (Red Hat), Docker, Vercel, Cloudflare, CI/CD, DNS / SPF / DKIM / DMARC
 
 ### Credentials
