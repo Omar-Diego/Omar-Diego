@@ -7,11 +7,11 @@
 
   <!-- Row 1: Inline tabular metrics -->
   <g transform="translate(0, 0)">
-    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">1,096</text>
+    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">1,101</text>
     <text x="0" y="48" class="sans" font-size="12" fill="#59636e">Contributions (12m)</text>
   </g>
   <g transform="translate(180, 0)">
-    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">188</text>
+    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">189</text>
     <text x="0" y="48" class="sans" font-size="12" fill="#59636e">Active days</text>
   </g>
   <g transform="translate(330, 0)">
@@ -19,7 +19,7 @@
     <text x="0" y="48" class="sans" font-size="12" fill="#59636e">Pull requests</text>
   </g>
   <g transform="translate(475, 0)">
-    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">26</text>
+    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">27</text>
     <text x="0" y="48" class="sans" font-size="12" fill="#59636e">Authored repos</text>
   </g>
   <text x="860" y="24" text-anchor="end" class="mono" font-size="11" fill="#59636e">Updated 2026-12-16</text>
@@ -29,7 +29,7 @@
 
   <!-- Left column: 20-week cadence -->
   <text x="0" y="90" class="sans" font-size="12" font-weight="600" fill="#32383f">Last 20 weeks</text>
-  <text x="420" y="90" text-anchor="end" class="mono" font-size="11" fill="#59636e">544 commits · peak 81/wk</text>
+  <text x="420" y="90" text-anchor="end" class="mono" font-size="11" fill="#59636e">549 commits · peak 81/wk</text>
   <rect x="0.00" y="112" width="16.25" height="64" rx="1.5" fill="#8c959f" opacity="0.95" />
   <rect x="21.25" y="147" width="16.25" height="29" rx="1.5" fill="#8c959f" opacity="0.73" />
   <rect x="42.50" y="172" width="16.25" height="4" rx="1.5" fill="#8c959f" opacity="0.57" />
@@ -49,29 +49,29 @@
   <rect x="340.00" y="174" width="16.25" height="2" rx="1.5" fill="#e5e7eb" opacity="1" />
   <rect x="361.25" y="170" width="16.25" height="6" rx="1.5" fill="#8c959f" opacity="0.59" />
   <rect x="382.50" y="151" width="16.25" height="25" rx="1.5" fill="#8c959f" opacity="0.71" />
-  <rect x="403.75" y="164" width="16.25" height="12" rx="1.5" fill="#8c959f" opacity="0.62" />
+  <rect x="403.75" y="160" width="16.25" height="16" rx="1.5" fill="#8c959f" opacity="0.65" />
   <line x1="0" y1="178" x2="420" y2="178" stroke="#d1d9e0" stroke-width="1" />
 
   <!-- Right column: Language distribution -->
   <text x="470" y="90" class="sans" font-size="12" font-weight="600" fill="#32383f">Languages</text>
-  <text x="470" y="114" class="sans" font-size="12" font-weight="600" fill="#1f2328">TypeScript</text>
+  <text x="470" y="114" class="sans" font-size="12" font-weight="600" fill="#1f2328">Ruby</text>
   <rect x="562" y="108" width="240" height="4" rx="1" fill="#eaeef2" />
-  <rect x="562" y="108" width="152" height="4" rx="1" fill="#1d4ed8" />
-  <text x="860" y="114" text-anchor="end" class="mono" font-size="11" fill="#59636e">63.4%</text>
-  <text x="470" y="130" class="sans" font-size="12" font-weight="400" fill="#32383f">HTML</text>
+  <rect x="562" y="108" width="142" height="4" rx="1" fill="#1d4ed8" />
+  <text x="860" y="114" text-anchor="end" class="mono" font-size="11" fill="#59636e">59.0%</text>
+  <text x="470" y="130" class="sans" font-size="12" font-weight="400" fill="#32383f">TypeScript</text>
   <rect x="562" y="124" width="240" height="4" rx="1" fill="#eaeef2" />
-  <rect x="562" y="124" width="34" height="4" rx="1" fill="#8c959f" />
-  <text x="860" y="130" text-anchor="end" class="mono" font-size="11" fill="#59636e">14.3%</text>
-  <text x="470" y="146" class="sans" font-size="12" font-weight="400" fill="#32383f">JavaScript</text>
+  <rect x="562" y="124" width="44" height="4" rx="1" fill="#8c959f" />
+  <text x="860" y="130" text-anchor="end" class="mono" font-size="11" fill="#59636e">18.5%</text>
+  <text x="470" y="146" class="sans" font-size="12" font-weight="400" fill="#32383f">HTML</text>
   <rect x="562" y="140" width="240" height="4" rx="1" fill="#eaeef2" />
-  <rect x="562" y="140" width="34" height="4" rx="1" fill="#8c959f" />
-  <text x="860" y="146" text-anchor="end" class="mono" font-size="11" fill="#59636e">14.1%</text>
-  <text x="470" y="162" class="sans" font-size="12" font-weight="400" fill="#32383f">Python</text>
+  <rect x="562" y="140" width="27" height="4" rx="1" fill="#8c959f" />
+  <text x="860" y="146" text-anchor="end" class="mono" font-size="11" fill="#59636e">11.1%</text>
+  <text x="470" y="162" class="sans" font-size="12" font-weight="400" fill="#32383f">JavaScript</text>
   <rect x="562" y="156" width="240" height="4" rx="1" fill="#eaeef2" />
-  <rect x="562" y="156" width="11" height="4" rx="1" fill="#8c959f" />
-  <text x="860" y="162" text-anchor="end" class="mono" font-size="11" fill="#59636e">4.6%</text>
-  <text x="470" y="178" class="sans" font-size="12" font-weight="400" fill="#32383f">Astro</text>
+  <rect x="562" y="156" width="24" height="4" rx="1" fill="#8c959f" />
+  <text x="860" y="162" text-anchor="end" class="mono" font-size="11" fill="#59636e">10.1%</text>
+  <text x="470" y="178" class="sans" font-size="12" font-weight="400" fill="#32383f">Python</text>
   <rect x="562" y="172" width="240" height="4" rx="1" fill="#eaeef2" />
-  <rect x="562" y="172" width="9" height="4" rx="1" fill="#8c959f" />
-  <text x="860" y="178" text-anchor="end" class="mono" font-size="11" fill="#59636e">3.6%</text>
+  <rect x="562" y="172" width="3" height="4" rx="1" fill="#8c959f" />
+  <text x="860" y="178" text-anchor="end" class="mono" font-size="11" fill="#59636e">1.3%</text>
 </svg>
