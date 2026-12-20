@@ -11,7 +11,7 @@
     <text x="0" y="48" class="sans" font-size="12" fill="#59636e">Contributions (12m)</text>
   </g>
   <g transform="translate(180, 0)">
-    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">191</text>
+    <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">190</text>
     <text x="0" y="48" class="sans" font-size="12" fill="#59636e">Active days</text>
   </g>
   <g transform="translate(330, 0)">
@@ -22,34 +22,34 @@
     <text x="0" y="28" class="sans" font-size="24" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">27</text>
     <text x="0" y="48" class="sans" font-size="12" fill="#59636e">Authored repos</text>
   </g>
-  <text x="860" y="24" text-anchor="end" class="mono" font-size="11" fill="#59636e">Updated 2026-12-19</text>
+  <text x="860" y="24" text-anchor="end" class="mono" font-size="11" fill="#59636e">Updated 2026-12-20</text>
 
   <!-- Divider -->
   <line x1="0" y1="66" x2="860" y2="66" stroke="#d1d9e0" stroke-width="1" />
 
   <!-- Left column: 20-week cadence -->
   <text x="0" y="90" class="sans" font-size="12" font-weight="600" fill="#32383f">Last 20 weeks</text>
-  <text x="420" y="90" text-anchor="end" class="mono" font-size="11" fill="#59636e">569 commits · peak 81/wk</text>
-  <rect x="0.00" y="112" width="16.25" height="64" rx="1.5" fill="#8c959f" opacity="0.95" />
-  <rect x="21.25" y="147" width="16.25" height="29" rx="1.5" fill="#8c959f" opacity="0.73" />
+  <text x="420" y="90" text-anchor="end" class="mono" font-size="11" fill="#59636e">497 commits · peak 81/wk</text>
+  <rect x="0.00" y="147" width="16.25" height="29" rx="1.5" fill="#8c959f" opacity="0.73" />
+  <rect x="21.25" y="172" width="16.25" height="4" rx="1.5" fill="#8c959f" opacity="0.57" />
   <rect x="42.50" y="172" width="16.25" height="4" rx="1.5" fill="#8c959f" opacity="0.57" />
-  <rect x="63.75" y="172" width="16.25" height="4" rx="1.5" fill="#8c959f" opacity="0.57" />
-  <rect x="85.00" y="115" width="16.25" height="61" rx="1.5" fill="#8c959f" opacity="0.93" />
-  <rect x="106.25" y="142" width="16.25" height="34" rx="1.5" fill="#8c959f" opacity="0.76" />
-  <rect x="127.50" y="149" width="16.25" height="27" rx="1.5" fill="#8c959f" opacity="0.72" />
-  <rect x="148.75" y="104" width="16.25" height="72" rx="1.5" fill="#1d4ed8" opacity="1" />
-  <rect x="170.00" y="148" width="16.25" height="28" rx="1.5" fill="#8c959f" opacity="0.73" />
-  <rect x="191.25" y="142" width="16.25" height="34" rx="1.5" fill="#8c959f" opacity="0.76" />
-  <rect x="212.50" y="169" width="16.25" height="7" rx="1.5" fill="#8c959f" opacity="0.59" />
-  <rect x="233.75" y="171" width="16.25" height="5" rx="1.5" fill="#8c959f" opacity="0.58" />
-  <rect x="255.00" y="172" width="16.25" height="4" rx="1.5" fill="#8c959f" opacity="0.58" />
+  <rect x="63.75" y="115" width="16.25" height="61" rx="1.5" fill="#8c959f" opacity="0.93" />
+  <rect x="85.00" y="142" width="16.25" height="34" rx="1.5" fill="#8c959f" opacity="0.76" />
+  <rect x="106.25" y="149" width="16.25" height="27" rx="1.5" fill="#8c959f" opacity="0.72" />
+  <rect x="127.50" y="104" width="16.25" height="72" rx="1.5" fill="#1d4ed8" opacity="1" />
+  <rect x="148.75" y="148" width="16.25" height="28" rx="1.5" fill="#8c959f" opacity="0.73" />
+  <rect x="170.00" y="142" width="16.25" height="34" rx="1.5" fill="#8c959f" opacity="0.76" />
+  <rect x="191.25" y="169" width="16.25" height="7" rx="1.5" fill="#8c959f" opacity="0.59" />
+  <rect x="212.50" y="171" width="16.25" height="5" rx="1.5" fill="#8c959f" opacity="0.58" />
+  <rect x="233.75" y="172" width="16.25" height="4" rx="1.5" fill="#8c959f" opacity="0.58" />
+  <rect x="255.00" y="166" width="16.25" height="10" rx="1.5" fill="#8c959f" opacity="0.61" />
   <rect x="276.25" y="166" width="16.25" height="10" rx="1.5" fill="#8c959f" opacity="0.61" />
-  <rect x="297.50" y="166" width="16.25" height="10" rx="1.5" fill="#8c959f" opacity="0.61" />
-  <rect x="318.75" y="127" width="16.25" height="49" rx="1.5" fill="#8c959f" opacity="0.86" />
-  <rect x="340.00" y="174" width="16.25" height="2" rx="1.5" fill="#e5e7eb" opacity="1" />
-  <rect x="361.25" y="170" width="16.25" height="6" rx="1.5" fill="#8c959f" opacity="0.59" />
-  <rect x="382.50" y="151" width="16.25" height="25" rx="1.5" fill="#8c959f" opacity="0.71" />
-  <rect x="403.75" y="142" width="16.25" height="34" rx="1.5" fill="#8c959f" opacity="0.76" />
+  <rect x="297.50" y="127" width="16.25" height="49" rx="1.5" fill="#8c959f" opacity="0.86" />
+  <rect x="318.75" y="174" width="16.25" height="2" rx="1.5" fill="#e5e7eb" opacity="1" />
+  <rect x="340.00" y="170" width="16.25" height="6" rx="1.5" fill="#8c959f" opacity="0.59" />
+  <rect x="361.25" y="151" width="16.25" height="25" rx="1.5" fill="#8c959f" opacity="0.71" />
+  <rect x="382.50" y="142" width="16.25" height="34" rx="1.5" fill="#8c959f" opacity="0.76" />
+  <rect x="403.75" y="174" width="16.25" height="2" rx="1.5" fill="#e5e7eb" opacity="1" />
   <line x1="0" y1="178" x2="420" y2="178" stroke="#d1d9e0" stroke-width="1" />
 
   <!-- Right column: Language distribution -->
